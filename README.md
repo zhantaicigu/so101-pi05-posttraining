@@ -2,7 +2,7 @@
 
 SO101自建数据集、π0.5后训练与实机部署实践。由 [zhantaicigu](https://github.com/zhantaicigu) 维护。
 
-This project documents two π0.5 post-training runs on self-collected SO101 demonstrations, with recording adapters, training code, guarded deployment, experiment configurations and evidence. The 89-episode dataset is published on Hugging Face; model weights are not published yet. Results are case studies, not a controlled success-rate benchmark.
+This project documents two π0.5 post-training runs on self-collected SO101 demonstrations, with recording adapters, training code, guarded deployment, experiment configurations and evidence. The 89-episode dataset is published on Hugging Face; both 20k inference model bundles are published separately on Hugging Face. Results are case studies, not a controlled success-rate benchmark.
 
 ## 模型与版本
 
@@ -73,7 +73,7 @@ This project documents two π0.5 post-training runs on self-collected SO101 demo
 |---|---|
 | GitHub代码、说明与参数 | 本仓库 |
 | 完整89条数据与加载示例 | 已发布：[Hugging Face](https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab)；下载、校验及加载脚本已附 |
-| 1号、2号推理权重 | 导出工具已附，权重尚未发布 |
+| 1号、2号推理权重 | 已发布：[1号](https://huggingface.co/zhuantai/so101-pi05-model-1-20k) · [2号](https://huggingface.co/zhuantai/so101-pi05-model-2-20k)；约12.49GiB/模型 |
 | 展示网站 | 第四阶段制作，当前index.html为材料索引 |
 | 统一实机成功率 | 尚无符合统一协议的统计；[记录模板](evaluation/trials.csv) |
 
@@ -89,3 +89,11 @@ This project documents two π0.5 post-training runs on self-collected SO101 demo
 ```
 
 固定提交下载并验证全文件SHA256。Hub网页展示的是89行episode索引，训练输入需通过单episode加载器或准备脚本读取；不要把索引表直接当作frame级训练数据。
+
+## 模型下载与对应关系
+
+- [1号20k权重](https://huggingface.co/zhuantai/so101-pi05-model-1-20k)：最初A+B训练结果；新公开89条不是其训练集。
+- [2号20k权重](https://huggingface.co/zhuantai/so101-pi05-model-2-20k)：最新89条A+B训练结果，本地model_03。
+- [完整模型—数据—代码关系及固定版本下载](docs/模型数据关联.md)。
+
+权重许可与数据许可分别标明。两份导出均通过参数一致性和固定输入离线推理验证，未执行新实机实验。

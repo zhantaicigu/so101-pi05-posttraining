@@ -1,0 +1,64 @@
+{
+  "code_repository": "https://github.com/zhantaicigu/so101-pi05-posttraining",
+  "initialization": "official pi05_base (OpenPI assets)",
+  "models": [
+    {
+      "public_model": "1",
+      "internal_model": "1",
+      "repo_id": "zhuantai/so101-pi05-model-1-20k",
+      "url": "https://huggingface.co/zhuantai/so101-pi05-model-1-20k",
+      "dataset_relation": "NOT trained on latest-ab; historical initial A50+B50 currently unavailable",
+      "dataset_repo_id": null,
+      "dataset_revision": null,
+      "code_repository": "https://github.com/zhantaicigu/so101-pi05-posttraining",
+      "code_revision": "5109ed8b3372a3e692c8ea27729379f869d76d04",
+      "parameter_bytes": 13413735488,
+      "license": "gemma",
+      "revision": "bec3f0d014f289895745d29c0480bfc624ef31f5",
+      "version_tag": "v1.0",
+      "status": "UPLOADED_AND_REMOTE_VERIFIED",
+      "remote_parameter_lfs_hashes_verified": 51,
+      "small_metadata_public_download_verified": true,
+      "uploaded_at": "2026-12-22T23:43:43.234950+08:00",
+      "files": 69
+    },
+    {
+      "public_model": "2",
+      "internal_model": "3",
+      "repo_id": "zhuantai/so101-pi05-model-2-20k",
+      "url": "https://huggingface.co/zhuantai/so101-pi05-model-2-20k",
+      "dataset_relation": "trained_on",
+      "dataset_repo_id": "zhuantai/so101-pi05-latest-ab",
+      "dataset_revision": "3d899d3c4904d81938ae70d21d015658a1f5bf6d",
+      "code_repository": "https://github.com/zhantaicigu/so101-pi05-posttraining",
+      "code_revision": "5109ed8b3372a3e692c8ea27729379f869d76d04",
+      "parameter_bytes": 13413735488,
+      "license": "gemma",
+      "revision": "473666774c6cc36c27598a4c2a39bdf589f74064",
+      "version_tag": "v1.0",
+      "status": "UPLOADED_AND_REMOTE_VERIFIED",
+      "remote_parameter_lfs_hashes_verified": 51,
+      "small_metadata_public_download_verified": true,
+      "uploaded_at": "2026-12-22T23:43:43.186392+08:00",
+      "files": 69
+    }
+  ],
+  "dataset": {
+    "repo_id": "zhuantai/so101-pi05-latest-ab",
+    "role": "Training dataset for public Model 2 ONLY. Not Model 1 training data.",
+    "training_snapshot_revision": "3d899d3c4904d81938ae70d21d015658a1f5bf6d",
+    "episode_count": 89,
+    "license": "cc-by-4.0",
+    "backlinks_revision": "83e6e972ec2db01fc75d0ff589f765316f7744fb"
+  },
+  "public_vs_internal_mapping": {
+    "1": "historical initial A+B run",
+    "2": "model_03 latest A+B run",
+    "legacy_internal_model_02": "separate B+B+C experiment, excluded"
+  },
+  "licenses": {
+    "dataset": "cc-by-4.0",
+    "weights": "gemma",
+    "code": "project-authored license pending; upstream licenses retained"
+  }
+}

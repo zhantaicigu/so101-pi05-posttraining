@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "public_model": "2",
+  "step": 20000,
+  "parameter_arrays": 51,
+  "parameter_count": 3353433872,
+  "parameter_dtype": "float32",
+  "all_manifest_records_match_source": true,
+  "normalization_matches_source": true,
+  "source_vs_export_prediction_max_abs_difference": 0.0,
+  "prediction_shape": [
+    50,
+    6
+  ],
+  "task": "Pick up the green cube and put it inside the pink cup.",
+  "input_source_run_id": "20261222_140952_fcd4fb",
+  "hardware_opened": false,
+  "scope": "One identical recorded observation and fixed seed; proves export equivalence for this sample, not task success."
+}
