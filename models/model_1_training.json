@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "profile": "fp32-train",
+  "dtype": "float32",
+  "accum": 1,
+  "batch_size": 1,
+  "seed": 42,
+  "total_schedule_steps": 20000,
+  "warmup_steps": 500,
+  "peak_lr": 1e-05,
+  "end_lr": 1e-06,
+  "ema": null,
+  "base": "${WORKSPACE_ROOT}/03_pai0.5_So101/besic model/openpi-assets/checkpoints/pi05_base/params",
+  "augmentation": "mild_v1",
+  "save_every": 0,
+  "validate_every": 250,
+  "validation_anchors": 5,
+  "validation_repeats": 3,
+  "default_stop": 5000,
+  "checkpoint_steps": [
+    5000,
+    10000,
+    15000,
+    20000
+  ],
+  "save_best": false,
+  "data_fingerprint": {
+    "files": {
+      "train_manifest.csv": "eb2f2675b4c3420bad99988c89dd346b591df129ac854a86ff5b2e5a23e41fc7",
+      "validation_manifest.csv": "5f3bb065c8b4d64e1c24c6f8db1c4738a842af3ac6783201af0cee05c4c65d8d",
+      "test_manifest.csv": "5fe728c90a810c11ca029e7c8d5c88331bd64aa04f110d67577ace17c9bf7728",
+      "norm_stats.json": "3b4b690eaf849e8e7de400fac9f189d01964d5536469453f0a28c13e0bbecda4",
+      "technical_results.json": "22697017fcecef444534ee4d90b676390b7b06e824482058a4813f50bae4eac8",
+      "model_contract.json": "a2d87593b34aa00504b49dd6a3ba6dccf2f71fa63fc0f4f9d61da0beea29f366"
+    },
+    "counts": {
+      "train": 80,
+      "validation": 10,
+      "test": 10
+    }
+  },
+  "code_fingerprint": {
+    "train.py": "07d45414cdb09733429acf16dfb5926d14bdf057ba750c1081056d3c6a8ab2aa",
+    "dataset.py": "98e03a0ec6bf21159cffe0b91955dca40ed426ef3a1783b5ca6e8ed6402d25e2",
+    "checkpoint_io.py": "eb4e64b8f2c349f4a1d03a085ae06611459bfebee3b28d77a2089d4cf6bdf9b3",
+    "masked_loss.py": "8ad19cd7287a63fb7db806eb9431bbf6b5d3606030a3e4885a13147956f962d4"
+  }
+}

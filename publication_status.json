@@ -1,0 +1,28 @@
+{
+  "status": "CODE_AND_DOCUMENTATION_RELEASE",
+  "hardware_started": false,
+  "model_name_mapping": {
+    "base": {
+      "public_name": "π0.5原始基座",
+      "internal_id": null
+    },
+    "1": {
+      "public_name": "1号20k：最初A+B",
+      "internal_id": "1",
+      "run_id": "ab_fp32_20k_save5k10k15k20k"
+    },
+    "2": {
+      "public_name": "2号20k：最新A+B",
+      "internal_id": "3",
+      "run_id": "model_03_recollect_ab_fp32_20k"
+    },
+    "excluded_local_model_02": {
+      "reason": "本地旧model_02为另一组B+B+C实验，不是本次对外2号。"
+    }
+  },
+  "data_files_included": false,
+  "model_weights_included": false,
+  "videos_included": false,
+  "repository_url": "https://github.com/zhantaicigu/so101-pi05-posttraining",
+  "website_deployed": false
+}

@@ -1,0 +1,11 @@
+episode_id,group,split,frames,task_prompt,dataset_relative_path,data_available,scene_group_id,data_sha256
+V04_A_011,A,validation,466,Pick up the red cube and put it inside the pink cup.,,False,G02,dfd2623524bf202632a50a2ad3ce4c4decf5cc57d56992e814e861657d9e07a3
+V04_A_012,A,validation,403,Pick up the red cube and put it inside the white square cup.,,False,G02,d324c2cc66fd7c80786e2ed41cf9d6eb8dd57062b23fec05af9771c9961857f5
+V04_A_013,A,validation,551,Pick up the green cube and put it inside the pink cup.,,False,G02,e6d55f20c892378f6a6bf530c51c6879d9122dffcb084bee2f5d2f29d582479c
+V04_A_014,A,validation,808,Pick up the yellow cube and put it inside the pink cup.,,False,G02,361ad252dac7bb6002211f7118b34598987fe424a28521b83d6fd98e23ff322d
+V04_A_015,A,validation,458,Pick up the yellow cube and put it inside the white square cup.,,False,G02,1e9975016828dba34a42f9c0db4269eeaa1e3918e588eefcd1872069ac953096
+V04_B_011,B,validation,541,Pick up the green cube and place it on top of the yellow cube.,,False,G02,96568751313bcee26b82df5855e4db6fb854caff05ae40f3d053e6bb16b097ea
+V04_B_012,B,validation,506,Pick up the orange cube and place it on top of the red cube.,,False,G02,1d85267feb09dfc61a1a1c34af3e1457f2511ed4cfca6fc4bdccc7454679ae45
+V04_B_013,B,validation,694,Pick up the orange cube and place it on top of the yellow cube.,,False,G02,13cbba8a594cafd01b2376c1e92d608c37775ad1152cae0f78934d7b807649f8
+V04_B_014,B,validation,413,Pick up the red cube and place it on top of the blue cube.,,False,G02,b69a6c35bb80bb568b9b8ba302aec0a115c77c8f013b7b49d462d7012bb2095a
+V04_B_015,B,validation,394,Pick up the orange cube and place it on top of the green cube.,,False,G02,8a0ba697d19a197c4e433c6e696dc6581290fd3bc5a3772a5f9c47b2382b19fe

@@ -1,0 +1,38 @@
+[
+  {
+    "public_model": "1",
+    "camera": "top",
+    "planned_filename": "model_1_top.mp4",
+    "bytes": 239592228,
+    "sha256": "cd177892e1a30f3c0a7bdec2e0b0d42f762d334e29ac2d5de7f62f1a2f93034b",
+    "review_status": "NEEDS_SEGMENT_REVIEW",
+    "included": false
+  },
+  {
+    "public_model": "1",
+    "camera": "wrist",
+    "planned_filename": "model_1_wrist.mp4",
+    "bytes": 103853063,
+    "sha256": "63bd85197a55ce07b3229692f3d379195adffc76e8873d70c93eed8348e1b861",
+    "review_status": "NEEDS_SEGMENT_REVIEW",
+    "included": false
+  },
+  {
+    "public_model": "2",
+    "camera": "top",
+    "planned_filename": "model_2_top.mp4",
+    "bytes": 63489047,
+    "sha256": "049bd41eb267a908db285c8a296857bdfb9fef6be4e55d976c77993496a69147",
+    "review_status": "NEEDS_SEGMENT_REVIEW",
+    "included": false
+  },
+  {
+    "public_model": "2",
+    "camera": "wrist",
+    "planned_filename": "model_2_wrist.mp4",
+    "bytes": 33684277,
+    "sha256": "7c8cd396070b978eba2653dc56983e07a1d189afd2cbb9eba03535e582f4245c",
+    "review_status": "NEEDS_SEGMENT_REVIEW",
+    "included": false
+  }
+]

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv*/
+.env
+.env.*
+.local/
+*.local.json
+*.log
+*.mp4
+*.safetensors
+*.npy
+*.npz
+checkpoints/
+datasets/

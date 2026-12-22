@@ -1,0 +1,37 @@
+[
+  {
+    "file": "upstream/openpi_LICENSE",
+    "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+    "scope": "Upstream text preserved; does not assign a license to project-authored content."
+  },
+  {
+    "file": "upstream/openpi_LICENSE_GEMMA.txt",
+    "sha256": "3e2c24001f9ef57bf7ec959a3658fbb49cdad113cdf394c264da9d16f9bdd132",
+    "scope": "Upstream text preserved; does not assign a license to project-authored content."
+  },
+  {
+    "file": "upstream/so101_base_code_LICENSE",
+    "sha256": "379ec5308e422726cab568e9dc3f6e8f817c4347a1c918e2668769f58d2d3283",
+    "scope": "Upstream text preserved; does not assign a license to project-authored content."
+  },
+  {
+    "file": "upstream/vlash_LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "scope": "Upstream text preserved; does not assign a license to project-authored content."
+  },
+  {
+    "file": "upstream/adapted_base_weights_LICENSE",
+    "sha256": "78c8947bad428878de8ee3feca8b6479bf702550ddffeb761c0f0e1dd7915392",
+    "scope": "Upstream text preserved; does not assign a license to project-authored content."
+  },
+  {
+    "file": "upstream/adapted_base_weights_NOTICE",
+    "sha256": "4c7a50a31fc0055ab2f1a388a5b25ba14d4874498b204078e33020241fda4163",
+    "scope": "Upstream text preserved; does not assign a license to project-authored content."
+  },
+  {
+    "file": "upstream/lerobot_LICENSE",
+    "sha256": "0583375a0ec642ec79c447781f34322b0cfa66baff31258214d040f1f6d86d7c",
+    "scope": "Upstream text preserved; does not assign a license to project-authored content."
+  }
+]

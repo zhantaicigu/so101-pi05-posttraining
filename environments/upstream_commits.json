@@ -1,0 +1,17 @@
+[
+  {
+    "name": "OpenPI",
+    "url": "https://github.com/Physical-Intelligence/openpi",
+    "installed_commit": "215abfb217dbac7d5f1273282331b9b1866c0479"
+  },
+  {
+    "name": "SO101 base code",
+    "url": "https://github.com/jinnymo/so101-pi05-base",
+    "installed_commit": "73167f4dba88633aeec95ba7a3b3881916fa9aaa"
+  },
+  {
+    "name": "VLASH",
+    "url": "https://github.com/mit-han-lab/vlash",
+    "installed_commit": "22cbabfee0f57874987c75a35a7dac129e695db0"
+  }
+]

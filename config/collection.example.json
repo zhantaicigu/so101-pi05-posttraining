@@ -1,0 +1,56 @@
+{
+  "robot": {
+    "type": "so101_follower",
+    "port": "${FOLLOWER_PORT}",
+    "id": "follower",
+    "calibration_dir": "${FOLLOWER_CALIBRATION_DIR}",
+    "use_degrees": true,
+    "disable_torque_on_disconnect": true,
+    "max_relative_target": null,
+    "cameras": {
+      "top": {
+        "type": "opencv",
+        "index_or_path": "${TOP_CAMERA}",
+        "width": 640,
+        "height": 480,
+        "fps": 30,
+        "fourcc": "YUYV",
+        "color_mode": "RGB"
+      },
+      "wrist": {
+        "type": "opencv",
+        "index_or_path": "${WRIST_CAMERA}",
+        "width": 640,
+        "height": 480,
+        "fps": 30,
+        "fourcc": "MJPG",
+        "color_mode": "RGB"
+      }
+    }
+  },
+  "teleop": {
+    "type": "so101_leader",
+    "port": "${LEADER_PORT}",
+    "id": "leader",
+    "calibration_dir": "${LEADER_CALIBRATION_DIR}",
+    "use_degrees": true
+  },
+  "dataset": {
+    "repo_id": "local/green_pink_example",
+    "root": "${EPISODE_OUTPUT}",
+    "single_task": "Put green cubes into the pink cup.",
+    "fps": 30,
+    "video": true,
+    "num_episodes": 1,
+    "episode_time_s": 60,
+    "reset_time_s": 15,
+    "push_to_hub": false,
+    "vcodec": "h264",
+    "streaming_encoding": false,
+    "num_image_writer_threads_per_camera": 4,
+    "num_image_writer_processes": 0
+  },
+  "display_data": false,
+  "play_sounds": false,
+  "resume": false
+}

@@ -1,0 +1,33 @@
+{
+  "backend": "official_openpi_jax_fp32",
+  "task_instruction": "Pick up the green cube and put it inside the pink cup.",
+  "n_action_steps": 10,
+  "overlap_steps": 5,
+  "control_hz": 20.0,
+  "flow_matching_steps": 15,
+  "compile_model": true,
+  "compile_warmup_iterations": 3,
+  "relative_target_mode": "bounded",
+  "max_relative_target": {
+    "shoulder_pan.pos": 5.0,
+    "shoulder_lift.pos": 5.0,
+    "elbow_flex.pos": 5.0,
+    "wrist_flex.pos": 5.0,
+    "wrist_roll.pos": 5.0,
+    "gripper.pos": 8.0
+  },
+  "gripper_min_position_ticks": 1840,
+  "gripper_min_percent": 9.133646742780389,
+  "busy_wait": false,
+  "serial_feedback_mode": "group_sync_read",
+  "reuse_cycle_feedback": false,
+  "goal_write_mode": "group_sync_write",
+  "release_on_exit": false,
+  "max_chunk_input_age_s": 0.75,
+  "chunk_execution_timeout_s": 2.0,
+  "arm_range_policy": "servo_hardware",
+  "normalization": "train-only q01/q99 exactly once",
+  "state_conditioning": "pi05_discrete_state_tokens",
+  "jax_worker_protocol": "config_v1",
+  "keep_alive_on_fault": true
+}

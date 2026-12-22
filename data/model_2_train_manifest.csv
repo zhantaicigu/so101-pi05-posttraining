@@ -1,0 +1,80 @@
+episode_id,group,split,frames,task_prompt,dataset_relative_path,data_available,scene_group_id,data_sha256
+RAB_A_001,recaptured_A,train,440,Put red cubes into the pink cup.,episodes/RAB_A_001,True,RAB_G00,65f7ed4ead7cc1f50790acdf4d0a2bd26f8d014009766a1b307cfb6e44ffce1c
+RAB_A_002,recaptured_A,train,371,Put orange cubes into the white paper cup.,episodes/RAB_A_002,True,RAB_G00,e747598d1cd765db42ccb164787124cc9638c15561c06692d97d50f857089960
+RAB_A_003,recaptured_A,train,412,Put yellow cubes into the pink cup.,episodes/RAB_A_003,True,RAB_G00,761f4120dd46f93bf71f48610d362da87c442e6641c029515476305689d7c5ff
+RAB_A_004,recaptured_A,train,421,Put green cubes into the white paper cup.,episodes/RAB_A_004,True,RAB_G00,b5ae7655f8c19971c45fc058ef91220ce60609edb4ec06e683a88173acd7d068
+RAB_A_005,recaptured_A,train,400,Put blue cubes into the pink cup.,episodes/RAB_A_005,True,RAB_G00,36af783a9f87b23b8755d5044ee9f8e1c8561ff90c7539e028f58b64cb0c86ed
+RAB_A_006,recaptured_A,train,345,Put red cubes into the white paper cup.,episodes/RAB_A_006,True,RAB_G01,3081b0f7680c0cf4ff9adc8fcf41620be525738794602ed7303eace1ab133fad
+RAB_A_007,recaptured_A,train,440,Put orange cubes into the pink cup.,episodes/RAB_A_007,True,RAB_G01,9bc8cd08d36ce73219959e133b7194f4184bc75b5141d06648cb7e49dce793eb
+RAB_A_008,recaptured_A,train,351,Put yellow cubes into the white paper cup.,episodes/RAB_A_008,True,RAB_G01,13b0f0101ab145e6b302feb816a4e8de9abf2fc6795b820fdaadda0eda92162c
+RAB_A_009,recaptured_A,train,382,Put green cubes into the pink cup.,episodes/RAB_A_009,True,RAB_G01,d193c29a2209e73d7e1704bd39a15355c62b3adc9f2480978bdbd6a037423f17
+RAB_A_010,recaptured_A,train,348,Put blue cubes into the white paper cup.,episodes/RAB_A_010,True,RAB_G01,672bc4a8cbc18f5bd9efc611583c03123d4bad1a5b4051afc315d47a03d81f35
+RAB_A_011,recaptured_A,train,313,Put red cubes into the pink cup.,episodes/RAB_A_011,True,RAB_G02,b15de787a30f848e15adf3f3d0d2245374f66fc6758deba4dfee133cd0f8cd2c
+RAB_A_012,recaptured_A,train,404,Put orange cubes into the white paper cup.,episodes/RAB_A_012,True,RAB_G02,86cd81cc13a5ecc7f0b704fab07490edef613d6e2dcefb4d1e673f9ca9efb10e
+RAB_A_013,recaptured_A,train,342,Put yellow cubes into the pink cup.,episodes/RAB_A_013,True,RAB_G02,5aa4658207360167bfb1ccf2103d8b4463fe7def87415c847afeb4edd7c370e5
+RAB_A_014,recaptured_A,train,291,Put green cubes into the white paper cup.,episodes/RAB_A_014,True,RAB_G02,09d62c53be5de9c5c408b4808676ee91f41bf9ad2b30d03c6e427dbc7bd5d9f2
+RAB_A_015,recaptured_A,train,357,Put blue cubes into the pink cup.,episodes/RAB_A_015,True,RAB_G02,9b4149310354ee86f96fab794a16ef8416fa65c59f46495dbc496ea526c2def5
+RAB_A_016,recaptured_A,train,340,Put red cubes into the white paper cup.,episodes/RAB_A_016,True,RAB_G03,696e50ec5b3c70641bac7bf6ebd89ed77f597037b48f5f6a8c00bc1fb46a8527
+RAB_A_017,recaptured_A,train,396,Put orange cubes into the pink cup.,episodes/RAB_A_017,True,RAB_G03,fc495e211b372682626fef9cfeafc04a2aa36be86a7fc6b0d83ac44444e238f8
+RAB_A_018,recaptured_A,train,326,Put yellow cubes into the white paper cup.,episodes/RAB_A_018,True,RAB_G03,4f673b5ab60a349aa723e0bd641a6f6b25be30bbf93cd9c6936762275c1e714a
+RAB_A_019,recaptured_A,train,274,Put green cubes into the pink cup.,episodes/RAB_A_019,True,RAB_G03,48c260ffbb74854f54ddca4c81df02c7be85889e890ec0cac4b1241c95969c30
+RAB_A_020,recaptured_A,train,328,Put blue cubes into the white paper cup.,episodes/RAB_A_020,True,RAB_G03,0a8da1c1917aea3ddbae8639783c1587df881cac2aca2c88856d6e100e786344
+RAB_A_021,recaptured_A,train,531,Put red cubes into the pink cup.,episodes/RAB_A_021,True,RAB_G04,58d60e6f4b7791ee069335c1fca2ac282dde1c7a248329697aa039f1e68eba12
+RAB_A_022,recaptured_A,train,520,Put orange cubes into the white paper cup.,episodes/RAB_A_022,True,RAB_G04,c63d054b3caea1a7ce4175c653fcfe89c9bf2954f877b97684f2b92c883c94f3
+RAB_A_023,recaptured_A,train,491,Put yellow cubes into the pink cup.,episodes/RAB_A_023,True,RAB_G04,dfa9cb11e761e29acf6ebcd60ac23b2d0d988c8ab3be26d9497d75b7aa6d4baf
+RAB_A_024,recaptured_A,train,531,Put green cubes into the white paper cup.,episodes/RAB_A_024,True,RAB_G04,7c1717f06e663326702d5af919d7feb3113ce2db73bc24db537716ebc8d9c28d
+RAB_A_025,recaptured_A,train,579,Put blue cubes into the pink cup.,episodes/RAB_A_025,True,RAB_G04,1098fddb79d8288c40dbbb9cc258c75caeee8a82396b0f9cdab9f9006489a8e6
+RAB_A_026,recaptured_A,train,471,Put red cubes into the white paper cup.,episodes/RAB_A_026,True,RAB_G05,1bc22fb4ba4b79982ca877c971f1327a18b1b9be68576a52a298c8082d486751
+RAB_A_027,recaptured_A,train,595,Put orange cubes into the pink cup.,episodes/RAB_A_027,True,RAB_G05,1d6da0b906ef11f12923f5ebed6fbee64a3724909f95e6a2afa20c489532c4b7
+RAB_A_028,recaptured_A,train,557,Put yellow cubes into the white paper cup.,episodes/RAB_A_028,True,RAB_G05,fffda97fed254fac3732ebf804824b4a683fe8eec3b98febec5758de1057291c
+RAB_A_029,recaptured_A,train,631,Put green cubes into the pink cup.,episodes/RAB_A_029,True,RAB_G05,530f03981eaa5e0057f37846c36377f9ef8dcc83666bcbe9fb956bc99ecc25e0
+RAB_A_030,recaptured_A,train,621,Put blue cubes into the white paper cup.,episodes/RAB_A_030,True,RAB_G05,6095fe0362585781c6d4e819ff0539e25a2e8fd220e616d950a528877cd2def8
+RAB_A_031,recaptured_A,train,897,Put red cubes into the pink cup.,episodes/RAB_A_031,True,RAB_G06,38568e341a8e900b712cf4a3ee988e770970005b619817682d931b6bf98da399
+RAB_A_032,recaptured_A,train,750,Put orange cubes into the white paper cup.,episodes/RAB_A_032,True,RAB_G06,6768e6d3e1839f1e4275d296b1b7f8b4d2806071e5455f6f72948139840870cc
+RAB_A_033,recaptured_A,train,709,Put yellow cubes into the pink cup.,episodes/RAB_A_033,True,RAB_G06,ba6aaf47314c18ab1aed4f47efa75414f0ca7dd3e0e2d130c619814487de0e44
+RAB_A_034,recaptured_A,train,608,Put green cubes into the white paper cup.,episodes/RAB_A_034,True,RAB_G06,919124e9b22c3d1253edf08e9ca6317bb0fb0e6b3b5f9b91f35282b6d26448b5
+RAB_A_035,recaptured_A,train,725,Put blue cubes into the pink cup.,episodes/RAB_A_035,True,RAB_G06,ff47a8afd8fb6cbba540c74dee2e9642ed2f54cf82f0516d84e723e822abd038
+RAB_A_036,recaptured_A,train,783,Put red cubes into the white paper cup.,episodes/RAB_A_036,True,RAB_G07,18caed1ed4f4c6adbeb9a191426077422e67f726db115e931b57c71b27dc0494
+RAB_A_037,recaptured_A,train,809,Put orange cubes into the pink cup.,episodes/RAB_A_037,True,RAB_G07,338f780bf3c24a8c75dcd4aa8bbe481c93f96f5a74eb6e28dcf07173f4151507
+RAB_A_038,recaptured_A,train,625,Put yellow cubes into the white paper cup.,episodes/RAB_A_038,True,RAB_G07,80a35b787137d67be568a440d64c501ebe34e66fe00720d371dde69f4d915e56
+RAB_A_039,recaptured_A,train,754,Put green cubes into the pink cup.,episodes/RAB_A_039,True,RAB_G07,359d07871728e5588fe2cd40f60994e502bdf0a4f0b3063e02c7d47ebb5333dc
+RAB_A_040,recaptured_A,train,796,Put blue cubes into the white paper cup.,episodes/RAB_A_040,True,RAB_G07,34554fc1617c711dc401eac96d26196ea22ef629572a6b90cf68a1ec74b29a2b
+RAB_B_001,recaptured_B,train,399,Pick up the red cube and place it on top of the orange cube.,episodes/RAB_B_001,True,RAB_G00,8ef365c3cbeaf8dba7712cf775c68756d286a94832ba4bdb10e891208c72819e
+RAB_B_002,recaptured_B,train,378,Pick up the orange cube and place it on top of the yellow cube.,episodes/RAB_B_002,True,RAB_G00,2fdf637f393c40fe697930c5360a1e86ea3a22c5e4dfb4311d7080e63587bfe6
+RAB_B_003,recaptured_B,train,385,Pick up the yellow cube and place it on top of the green cube.,episodes/RAB_B_003,True,RAB_G00,8d7d3d144ef757af895bab4435da47299c9218f09defaefa1cce8e152c6e0ea5
+RAB_B_004,recaptured_B,train,335,Pick up the green cube and place it on top of the blue cube.,episodes/RAB_B_004,True,RAB_G00,d253671d76b55b344ae01a69f8c3438e89897d16a4c96ec0886a5b2f0ada6827
+RAB_B_005,recaptured_B,train,365,Pick up the blue cube and place it on top of the red cube.,episodes/RAB_B_005,True,RAB_G00,f044b1f4dacb44d2ffb281cd9a39cf1bc075b196f51eead07dcde1d04f0e11ad
+RAB_B_006,recaptured_B,train,358,Pick up the red cube and place it on top of the yellow cube.,episodes/RAB_B_006,True,RAB_G01,84da1f2c00e70b47ae4c12ce412fc13cc25f24c3026bf614df6ea4d66cd59d1b
+RAB_B_007,recaptured_B,train,335,Pick up the orange cube and place it on top of the green cube.,episodes/RAB_B_007,True,RAB_G01,a6fcf3b3982fa2b4b8a1a6df1d65417fd8c5802310ecf819053fafd12277bbcd
+RAB_B_008,recaptured_B,train,394,Pick up the yellow cube and place it on top of the blue cube.,episodes/RAB_B_008,True,RAB_G01,756b14db510f386bbdefd4049e68ab7e1b27cead243facf4695516c8303fc564
+RAB_B_009,recaptured_B,train,404,Pick up the green cube and place it on top of the red cube.,episodes/RAB_B_009,True,RAB_G01,f266b721e2b38da20fc6a355ac8af64360a75688fecba35e6aab650a3ca806c2
+RAB_B_010,recaptured_B,train,379,Pick up the blue cube and place it on top of the orange cube.,episodes/RAB_B_010,True,RAB_G01,6a6b571e15b74d2769752e85db4f19e145d69cb9b871e1a8c850f1b6f0eb6835
+RAB_B_011,recaptured_B,train,362,Pick up the red cube and place it on top of the green cube.,episodes/RAB_B_011,True,RAB_G02,478a49608e3525d5c81c36b2700941d4ced920dafbe23d4992c9fc0918fcaf53
+RAB_B_012,recaptured_B,train,390,Pick up the orange cube and place it on top of the blue cube.,episodes/RAB_B_012,True,RAB_G02,6e1d9df67e4f2f03b552671cca3636b403e4b93bcdb4a84c27de7adc68458e58
+RAB_B_013,recaptured_B,train,375,Pick up the yellow cube and place it on top of the red cube.,episodes/RAB_B_013,True,RAB_G02,78445e678eaf69f5eec359747aacbccd84a913c388dfdabb86a3cf1e90579018
+RAB_B_014,recaptured_B,train,390,Pick up the green cube and place it on top of the orange cube.,episodes/RAB_B_014,True,RAB_G02,68c4e1afa72056ceb93a60186c9ec5ef7ed9441eeafaeb87ed38973d46dc6619
+RAB_B_015,recaptured_B,train,420,Pick up the blue cube and place it on top of the yellow cube.,episodes/RAB_B_015,True,RAB_G02,022e6f3ea6a0d87d8237b7a452eda3e1882f8a474ba2891dc04c95302674649d
+RAB_B_016,recaptured_B,train,380,Pick up the red cube and place it on top of the blue cube.,episodes/RAB_B_016,True,RAB_G03,d14104a00a2717e2a2f8a1f8e2745d733452c5a01c00b43b4896a0e3faf8e3bb
+RAB_B_017,recaptured_B,train,365,Pick up the orange cube and place it on top of the red cube.,episodes/RAB_B_017,True,RAB_G03,c4a168dfa7a5345b7e3e19e584801b65ccba038e42c3bf2deda32e3106d9739c
+RAB_B_018,recaptured_B,train,397,Pick up the yellow cube and place it on top of the orange cube.,episodes/RAB_B_018,True,RAB_G03,13885efee01819e9f7941de55e53d1be6973f7f97b8c4859dda931d5a29d1d0d
+RAB_B_019,recaptured_B,train,397,Pick up the green cube and place it on top of the yellow cube.,episodes/RAB_B_019,True,RAB_G03,89bfe562bac71d94a47a748084a63bbce9b6cda04a0720222bf3e3590d036583
+RAB_B_020,recaptured_B,train,359,Pick up the blue cube and place it on top of the green cube.,episodes/RAB_B_020,True,RAB_G03,0c8d7a9ab2bac00e6feaa417c1a1d01fcd010e6dca1437b0c4e55d7fa69f8c6b
+RAB_B_021,recaptured_B,train,346,Pick up the red cube and place it on top of the orange cube.,episodes/RAB_B_021,True,RAB_G04,c351e3c750b036ed3e2c8d663b5696426ba36d131f7aa6fda9f224f9d19c26e4
+RAB_B_022,recaptured_B,train,506,Pick up the orange cube and place it on top of the yellow cube.,episodes/RAB_B_022,True,RAB_G04,6f7e87cec33aa26f884cb2be70324c251aa4a6082bd58b6ac31f95429a8ed6e4
+RAB_B_023,recaptured_B,train,433,Pick up the yellow cube and place it on top of the green cube.,episodes/RAB_B_023,True,RAB_G04,fe5d3caf46acefb11a246600d96a3077668f98747a90a6c06ed81e2e5f1bfede
+RAB_B_024,recaptured_B,train,376,Pick up the green cube and place it on top of the blue cube.,episodes/RAB_B_024,True,RAB_G04,d940eb673d5967ae96dd3b788c30a87e3a966dfca653d52920ef0760991f1746
+RAB_B_025,recaptured_B,train,357,Pick up the blue cube and place it on top of the red cube.,episodes/RAB_B_025,True,RAB_G04,e4e110eef820c2cd46fe566f25f3f8dea568c2a3cf269e3a4ee4ea538ff7cf8d
+RAB_B_026,recaptured_B,train,354,Pick up the red cube and place it on top of the yellow cube.,episodes/RAB_B_026,True,RAB_G05,4247ff32c268a0b7b4bb0cc0fd51e924862c5b0be79b291450d61cc003594312
+RAB_B_027,recaptured_B,train,352,Pick up the orange cube and place it on top of the green cube.,episodes/RAB_B_027,True,RAB_G05,96c2e7b61d1d1acb8786ca6075abc509df123f5fec1d40e1cb8cdc4d566584b1
+RAB_B_029,recaptured_B,train,352,Pick up the green cube and place it on top of the red cube.,episodes/RAB_B_029,True,RAB_G05,53db8230b5cc858bd82585cc37396145357a496c08ad1a9b3efc5d3e9c4a45c6
+RAB_B_030,recaptured_B,train,365,Pick up the blue cube and place it on top of the orange cube.,episodes/RAB_B_030,True,RAB_G05,054025b2c624f695ea6c01be1f218c3371a1227f9ce84f62e7fde6ce13ed338b
+RAB_B_031,recaptured_B,train,335,Pick up the red cube and place it on top of the green cube.,episodes/RAB_B_031,True,RAB_G06,a235cc6c79b9d5cd4e630946ed5a7c23856eba133e7ec974c7501337108b992e
+RAB_B_032,recaptured_B,train,346,Pick up the orange cube and place it on top of the blue cube.,episodes/RAB_B_032,True,RAB_G06,907eea2a44ec839ccab97cce78cd8aa9a3de18b655e5a49649b504fa06e612d3
+RAB_B_033,recaptured_B,train,444,Pick up the yellow cube and place it on top of the red cube.,episodes/RAB_B_033,True,RAB_G06,a48becf6f50fa31b10de6fc3724a1b2c18e99480423ca4955d08d708150b38aa
+RAB_B_034,recaptured_B,train,393,Pick up the green cube and place it on top of the orange cube.,episodes/RAB_B_034,True,RAB_G06,2cb8756a63955bc7f5e5887d810b98a644cd515f0147a1c97808a10a79218ec6
+RAB_B_035,recaptured_B,train,342,Pick up the blue cube and place it on top of the yellow cube.,episodes/RAB_B_035,True,RAB_G06,d9dec0e91ab2e891168b85c2e605995951e44536110ebeb5ec89e7cb29a31143
+RAB_B_036,recaptured_B,train,404,Pick up the red cube and place it on top of the blue cube.,episodes/RAB_B_036,True,RAB_G07,45245d4d34314da463c7b8dd1481d18bea32cfd588e99626d1e4e636162f2404
+RAB_B_037,recaptured_B,train,336,Pick up the orange cube and place it on top of the red cube.,episodes/RAB_B_037,True,RAB_G07,c4d0cf0e37bdeac55fe400c7f836d9ff8ca6477be95dbff1a533f78e7a2edb89
+RAB_B_038,recaptured_B,train,389,Pick up the yellow cube and place it on top of the orange cube.,episodes/RAB_B_038,True,RAB_G07,233e9e0e58be9f5f5afd5e8f0ff103f2cdcfd68bf39ae9d85acbf19e737a7908
+RAB_B_039,recaptured_B,train,459,Pick up the green cube and place it on top of the yellow cube.,episodes/RAB_B_039,True,RAB_G07,cd02a8c70cc63f94b812c611202699c1e8784e58f859f7aab46bd028308b9394
+RAB_B_040,recaptured_B,train,384,Pick up the blue cube and place it on top of the green cube.,episodes/RAB_B_040,True,RAB_G07,0598c3c2f2e002ac62acd049035657093a6f68494871c8245a9c58794648cf73

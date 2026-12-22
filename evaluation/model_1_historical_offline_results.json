@@ -1,0 +1,191 @@
+{
+  "domain": "historical_offline_and_proxy_simulation",
+  "rerun_for_publication": false,
+  "source_summary": {
+    "offline_status": "COMPLETE",
+    "simulation_status": "COMPLETE",
+    "offline_models": 5,
+    "simulation_trials": 30,
+    "offline_results": [
+      {
+        "label": "base",
+        "masked_flow_loss": 0.30471685893005795,
+        "loss_by_task": {
+          "A": 0.3319667677084605,
+          "B": 0.2774669501516554
+        },
+        "arm_MAE_degrees": 30.927076756853943,
+        "gripper_MAE_percentage_points": 14.061366729343927
+      },
+      {
+        "label": 5000,
+        "masked_flow_loss": 0.047128923294237915,
+        "loss_by_task": {
+          "A": 0.03820470878336993,
+          "B": 0.05605313780510591
+        },
+        "arm_MAE_degrees": 6.501856656038757,
+        "gripper_MAE_percentage_points": 2.718313959976573
+      },
+      {
+        "label": 10000,
+        "masked_flow_loss": 0.04097026141438012,
+        "loss_by_task": {
+          "A": 0.037573181372135875,
+          "B": 0.04436734145662437
+        },
+        "arm_MAE_degrees": 5.8488195719754135,
+        "gripper_MAE_percentage_points": 1.7988447445686364
+      },
+      {
+        "label": 15000,
+        "masked_flow_loss": 0.036697945847926246,
+        "loss_by_task": {
+          "A": 0.03181174661990048,
+          "B": 0.04158414507595201
+        },
+        "arm_MAE_degrees": 4.887071476027953,
+        "gripper_MAE_percentage_points": 1.0737462679440912
+      },
+      {
+        "label": 20000,
+        "masked_flow_loss": 0.036747368375330956,
+        "loss_by_task": {
+          "A": 0.03152760140882391,
+          "B": 0.041967135341838005
+        },
+        "arm_MAE_degrees": 4.869479249554345,
+        "gripper_MAE_percentage_points": 1.232714803277466
+      }
+    ],
+    "simulation_rows": [
+      [
+        "base",
+        "historical_bin",
+        "3",
+        "0",
+        "0",
+        "0.0041",
+        "0"
+      ],
+      [
+        "base",
+        "historical_stack",
+        "3",
+        "0",
+        "0",
+        "0.0106",
+        "0"
+      ],
+      [
+        "5000",
+        "historical_bin",
+        "3",
+        "0",
+        "1",
+        "0.0665",
+        "0"
+      ],
+      [
+        "5000",
+        "historical_stack",
+        "3",
+        "0",
+        "0",
+        "0.0165",
+        "0"
+      ],
+      [
+        "10000",
+        "historical_bin",
+        "3",
+        "0",
+        "3",
+        "0.0665",
+        "0"
+      ],
+      [
+        "10000",
+        "historical_stack",
+        "3",
+        "0",
+        "1",
+        "0.0452",
+        "0"
+      ],
+      [
+        "15000",
+        "historical_bin",
+        "3",
+        "0",
+        "3",
+        "0.0599",
+        "0"
+      ],
+      [
+        "15000",
+        "historical_stack",
+        "3",
+        "0",
+        "2",
+        "0.0551",
+        "0"
+      ],
+      [
+        "20000",
+        "historical_bin",
+        "3",
+        "0",
+        "3",
+        "0.0563",
+        "0"
+      ],
+      [
+        "20000",
+        "historical_stack",
+        "3",
+        "0",
+        "3",
+        "0.0613",
+        "0"
+      ]
+    ],
+    "real_robot_tested": false,
+    "language_status": "COMPLETE",
+    "duration_extension_status": "COMPLETE",
+    "status": "COMPLETE",
+    "video_verification": "PASS_36_VIDEOS",
+    "duration_pairing_verification": "PASS_INITIAL_OBSERVATIONS_AND_FIRST_6_ACTION_CHUNKS",
+    "training_snapshot_verification": "PASS",
+    "simulation_counts": {
+      "base": {
+        "trials": 6,
+        "grasp": 0,
+        "proxy_success": 0
+      },
+      "5000": {
+        "trials": 6,
+        "grasp": 1,
+        "proxy_success": 0
+      },
+      "10000": {
+        "trials": 6,
+        "grasp": 4,
+        "proxy_success": 0
+      },
+      "15000": {
+        "trials": 6,
+        "grasp": 5,
+        "proxy_success": 0
+      },
+      "20000": {
+        "trials": 6,
+        "grasp": 6,
+        "proxy_success": 0
+      }
+    },
+    "extended_trials": 6,
+    "extended_successes": 0,
+    "conclusion": "Action reconstruction and proxy grasping improved; full proxy placement not passed; no real-robot success claim."
+  }
+}

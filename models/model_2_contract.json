@@ -1,0 +1,24 @@
+{
+  "model_number": 3,
+  "initialization": "official pi05_base",
+  "counts": {
+    "train": 79,
+    "validation": 5,
+    "test": 5
+  },
+  "source_counts": {
+    "recaptured_A": 50,
+    "recaptured_B": 39
+  },
+  "normalization": "training split only; shared recaptured A+B q01/q99",
+  "sampling": "equal A/B source probability, then episode, then frame",
+  "action_semantics": "absolute degrees and gripper percent; six real dimensions; horizon 50",
+  "A_instruction_semantics": "color and cup only; no quantity requirement",
+  "validation_limitation": "Existing split retained. Validation and test contain only A; B041-050 not recorded.",
+  "excluded_episodes": {
+    "RAB_B_028": "Instruction yellow on blue; renewed video shows yellow on red."
+  },
+  "raw_sources_modified": false,
+  "follower_calibration_sha256": "001835b8131312eba5af681c0e0619f5887839c1afeb1b0c9dfda68778bd9456",
+  "selected_manifest_sha256": "d9f1e600b5f44891bc385fc3b5dd4aee078f282fce8991567ff739a6fc8c5eec"
+}

@@ -1,0 +1,17 @@
+{
+  "public_model": "2",
+  "internal_model": "3",
+  "completed_step": 20000,
+  "status": "COMPLETE",
+  "best_validation": {
+    "step": 14000,
+    "score": 0.03193441605505844,
+    "by_task": {
+      "recaptured_A": 0.03193441605505844
+    },
+    "seconds": 34.39543356420472
+  },
+  "first_500_mean_training_loss": 0.0939264132543467,
+  "last_1000_mean_training_loss": 0.013309030157772213,
+  "metrics_are_not_cross_model_rankings": true
+}

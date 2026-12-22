@@ -1,0 +1,43 @@
+{
+  "model": "official pi05_base / OpenPI JAX",
+  "action_semantics": "bounded absolute joint target; no delta action transform",
+  "axis_order": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll",
+    "gripper"
+  ],
+  "units": [
+    "degree",
+    "degree",
+    "degree",
+    "degree",
+    "degree",
+    "gripper percent 0..100"
+  ],
+  "image_mapping": {
+    "top": "base_0_rgb",
+    "wrist": "left_wrist_0_rgb",
+    "missing": "right_wrist_0_rgb mask=false"
+  },
+  "image_preprocess": "resize_with_pad 224x224; RGB",
+  "action_dim_real": 6,
+  "action_dim_model": 32,
+  "action_horizon": 50,
+  "normalization": "quantile q01/q99, training split only, shared A+B",
+  "tail_policy": "repeat last label for storage; mask all past-end labels and padded 26 dimensions; masked flow loss canonicalizes invalid noise/labels",
+  "source_dataset_files_modified": false,
+  "A_coordinate_issue": "nonblocking by explicit user instruction; not relabeled as physically verified",
+  "B_review": "current recollected files used",
+  "counts": {
+    "train": 80,
+    "validation": 10,
+    "test": 10
+  },
+  "train_stats_frames": {
+    "state": 37807,
+    "actions": 37807
+  }
+}

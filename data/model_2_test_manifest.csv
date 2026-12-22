@@ -1,0 +1,6 @@
+episode_id,group,split,frames,task_prompt,dataset_relative_path,data_available,scene_group_id,data_sha256
+RAB_A_046,recaptured_A,test,614,Put red cubes into the white paper cup.,episodes/RAB_A_046,True,RAB_G09,87e2ce8cf16bd8a9f59aab6f02f75659e69ade11db58e8e89eb9097eb82d6da9
+RAB_A_047,recaptured_A,test,725,Put orange cubes into the pink cup.,episodes/RAB_A_047,True,RAB_G09,917a13db8f913281596ea42e25b503f044f7143e64dabe0da96527d43057c073
+RAB_A_048,recaptured_A,test,652,Put yellow cubes into the white paper cup.,episodes/RAB_A_048,True,RAB_G09,68bd896efc7345832db02aafc50ed7bd339e8359313d6873b5df193b4cec048a
+RAB_A_049,recaptured_A,test,651,Put green cubes into the pink cup.,episodes/RAB_A_049,True,RAB_G09,641f90db469e5299f074f6f5df7291bac56b4ad2a165557c837ace3f301f6da0
+RAB_A_050,recaptured_A,test,794,Put blue cubes into the white paper cup.,episodes/RAB_A_050,True,RAB_G09,0e30633700c8e416b1493f754181f5cc73e3ff2e54e5f35f0bf8814ae6a6108b

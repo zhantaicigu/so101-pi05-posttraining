@@ -1,0 +1,81 @@
+episode_id,group,split,frames,task_prompt,dataset_relative_path,data_available,scene_group_id,data_sha256
+V04_A_001,A,train,537,Pick up the blue cube and put it inside the pink cup.,,False,G00,be541421d48ccf20d46d02f0bd70321fd460b89d2fef03bde1264d010038e4b1
+V04_A_002,A,train,426,Pick up the red cube and put it inside the white square cup.,,False,G00,1e0ecb465c2f68225fc32322f8b96422732bd50f172a169893b4f1b78a33c36e
+V04_A_003,A,train,495,Pick up the blue cube and put it inside the pink cup.,,False,G00,5b775968b28c5908072719c18429b0e3de36503093305e4b44c563ac3295be8f
+V04_A_004,A,train,568,Pick up the green cube and put it inside the pink cup.,,False,G00,2341a0b80dab6e7b23b9d52bab01453850a378f6339fc4f599687bb48634f874
+V04_A_005,A,train,501,Pick up the orange cube and put it inside the pink cup.,,False,G00,1d56342804894bad62df2f69bf4cb3d0e5f04d8203a864accda5f2c890a76398
+V04_A_006,A,train,513,Pick up the orange cube and put it inside the white square cup.,,False,G01,c8a1b84bcb24e8d876a0d0f95323cf8ee2a17d178b5c5bbe613fb495c75a8d36
+V04_A_007,A,train,477,Pick up the orange cube and put it inside the pink cup.,,False,G01,828fbedd06ef21d6a9f02b3b8a01d804201410860eb75bacd5210ce4d2d045a2
+V04_A_008,A,train,598,Pick up the yellow cube and put it inside the white square cup.,,False,G01,a157bcda19693af05a7e997e6707a78c1364fcd13d468d66389e4fa6a1bd94d0
+V04_A_009,A,train,647,Pick up the yellow cube and put it inside the pink cup.,,False,G01,7ca4cd08f8aa48827733a81d0125db8c02aca43f86729b56a3f8c95ecda112be
+V04_A_010,A,train,560,Pick up the blue cube and put it inside the white square cup.,,False,G01,4ba67a9a4f6456ed6662cd56809bb8feb11e576fb6eab5a6aa58bac4144f50ee
+V04_A_016,A,train,486,Pick up the yellow cube and put it inside the white square cup.,,False,G03,e81a13b00000ad9769f47dab68f24d26775b42796d2855232de7ecfd6f2da6e2
+V04_A_017,A,train,485,Pick up the blue cube and put it inside the white square cup.,,False,G03,173f0384f01c31ab7ce63a6c58be626ec781c1439b32a00444531c753727f0b4
+V04_A_018,A,train,400,Pick up the orange cube and put it inside the white square cup.,,False,G03,51d586ded3d53aeb5f138e704f9b8fdfaca7623a05b2269a28ce19510bcc50b2
+V04_A_019,A,train,651,Pick up the green cube and put it inside the white square cup.,,False,G03,30dd8562e3053ab8354da061b65846185a9ff8ed6c4dc200558c38b02777710c
+V04_A_020,A,train,386,Pick up the orange cube and put it inside the pink cup.,,False,G03,5854d9636c6ac439cb0328a088aa9786e96b015851517c6ec5e0fff44cf906fa
+V04_A_021,A,train,470,Pick up the red cube and put it inside the pink cup.,,False,G04,74b693bdd419c25c255926611db811092ed1cce3e04d4dd6ff43d76b8ee1a2ec
+V04_A_022,A,train,370,Pick up the orange cube and put it inside the white square cup.,,False,G04,d36573df7514053ccda7e9656edd155bc708461aa5d2dd10bffa427e436214aa
+V04_A_023,A,train,348,Pick up the blue cube and put it inside the pink cup.,,False,G04,48b6cba5c51917b0326b8b29dbbb08b0fadf3a19002c62f7852f1663dd680015
+V04_A_024,A,train,394,Pick up the blue cube and put it inside the pink cup.,,False,G04,6d93fe974775acbb0820390d76e21b50358c265acaa894b48730aafac5d44aa9
+V04_A_025,A,train,424,Pick up the orange cube and put it inside the pink cup.,,False,G04,bc14b952908c1d86bda0bca38fb60943a0592b1e94c110fd06d5064f7ca74553
+V04_A_026,A,train,455,Pick up the green cube and put it inside the pink cup.,,False,G05,e29f4221bd5099740af4604a7bd63289867a3c3fc9434575fb9a72110170b9d0
+V04_A_027,A,train,484,Pick up the yellow cube and put it inside the pink cup.,,False,G05,a78bb7a80f2320ef7286550ad8f258d2438c9a9273949097927d6ed7bcf7ce9e
+V04_A_028,A,train,349,Pick up the blue cube and put it inside the white square cup.,,False,G05,1c9f9323cb46b443e4faeac84c0d0ffc7a16e27524dd0ab0ad967d3777169807
+V04_A_029,A,train,447,Pick up the blue cube and put it inside the white square cup.,,False,G05,8ab67f822e5d05bbba1d947008c67bd1df6572b894e3da3424c63e59331396a6
+V04_A_030,A,train,356,Pick up the yellow cube and put it inside the pink cup.,,False,G05,2479f933fe9957800923941e819069cdcfbd16d7c9dfa095d497c529cb34c0b9
+V04_A_031,A,train,421,Pick up the yellow cube and put it inside the pink cup.,,False,G06,71c211d210acc498f5fbd6d96d3c2bdde36c7fb03964434abc983d032258a210
+V04_A_032,A,train,525,Pick up the green cube and put it inside the white square cup.,,False,G06,72184a98a27af7ce48b71a501925c3373bb2f18f1e3940050b9a7078363347ea
+V04_A_033,A,train,430,Pick up the yellow cube and put it inside the white square cup.,,False,G06,6996b2a3fb631cc9cf6a44afd28af545da7f14ad94dd19f4a0368cd650ad214e
+V04_A_034,A,train,428,Pick up the red cube and put it inside the white square cup.,,False,G06,f2bf31a831a71234e83cc3ea049366648a70e0e3cbfcf0da001d119db0695cca
+V04_A_035,A,train,363,Pick up the orange cube and put it inside the white square cup.,,False,G06,caa6a8b0d1119a422801107601a275e949adf9ab6f2941c6bbcaeab8290fa1bc
+V04_A_041,A,train,447,Pick up the orange cube and put it inside the white square cup.,,False,G08,28c28824f4586132d080580f0857836349b3d4d995484bd836cbe851ff41afc3
+V04_A_042,A,train,720,Pick up the red cube and put it inside the pink cup.,,False,G08,941767edcb65adfe8f1c1bd93e3576e7ee8b494cfa3023077beb1aab45577625
+V04_A_043,A,train,545,Pick up the blue cube and put it inside the pink cup.,,False,G08,d7c8d18564824f399670e7dab117a1c568c9b38070a035fc56ff1bb0a27f2ac1
+V04_A_044,A,train,320,Pick up the red cube and put it inside the pink cup.,,False,G08,0dd2014f4fc252ce17ba2373ff3854620643977bb1dbb269a31cb460427099ae
+V04_A_045,A,train,592,Pick up the green cube and put it inside the pink cup.,,False,G08,7408c1bf4688751e8390beea43124763e351c5c6b02df65f26e7da1f1af8eb8a
+V04_A_046,A,train,457,Pick up the green cube and put it inside the white square cup.,,False,G09,51fe50ebb8fbfe5ab9b4fb7f544cc2c7199fc3aa0debb82eef8187d52880b83a
+V04_A_047,A,train,469,Pick up the blue cube and put it inside the white square cup.,,False,G09,22097eff2e395c66ae3cc1319c33bb6a717ac1959d72eb66b528eef019dba0ec
+V04_A_048,A,train,410,Pick up the orange cube and put it inside the pink cup.,,False,G09,d5c009c72d0fe07a155b7a9dcd5c90922232d0678ce8f32133b2b267396327ff
+V04_A_049,A,train,442,Pick up the green cube and put it inside the pink cup.,,False,G09,e361cdeac3a8ac50a1c7ac11fd659a0cde692f9cc8bc31aa9e539feccd715fb1
+V04_A_050,A,train,423,Pick up the yellow cube and put it inside the white square cup.,,False,G09,8b476bd35e55754ee38ab41bab2878532f372ed8a960781a5a4d534fdc02b210
+V04_B_001,B,train,417,Pick up the blue cube and place it on top of the green cube.,,False,G00,9cfd307b8b7c00ddfe5f34a30ef499e61ba3ae17443d7c4ea22fefa9a90709f9
+V04_B_002,B,train,447,Pick up the red cube and place it on top of the green cube.,,False,G00,103c948a33fe6405dadbb4cb97c94cd51b5853e74df4f4014699f8076f53e0c0
+V04_B_003,B,train,505,Pick up the blue cube and place it on top of the green cube.,,False,G00,5a16a407663cc9e20e3cf9dba36cca14a68716300d746e4d4931ebf450eac591
+V04_B_004,B,train,450,Pick up the yellow cube and place it on top of the red cube.,,False,G00,5c4dc06c41b1d2cb3f649828e1376f448f6218adbea5ce8f25dd03c0631cbe2c
+V04_B_005,B,train,406,Pick up the yellow cube and place it on top of the orange cube.,,False,G00,b413af7ecb4e3fcf30777d5dfe583bd1da94cca5317695a754b4e82292b02761
+V04_B_006,B,train,390,Pick up the green cube and place it on top of the yellow cube.,,False,G01,f719c56ca7a4e47f77e86729d05f7c1cdf0cf9afc592754ca8f8eb355e2d9837
+V04_B_007,B,train,548,Pick up the blue cube and place it on top of the orange cube.,,False,G01,a6c57dd532ceaf084f0f592ca9759677a569668b6a665eba8d5b7378976050b4
+V04_B_008,B,train,486,Pick up the red cube and place it on top of the blue cube.,,False,G01,2195da257d47cbd7535db581272653275162e1068291369a1762c8e3ecc45f78
+V04_B_009,B,train,587,Pick up the yellow cube and place it on top of the green cube.,,False,G01,e467425368faa7ac0c6d3c9b9f0f8b59996eb7f111369130f33b1082ad26c9fd
+V04_B_010,B,train,655,Pick up the yellow cube and place it on top of the green cube.,,False,G01,4f731c5237b7bd02246d00e1b867628608728e5316530e7b560eb6d28799d6f3
+V04_B_016,B,train,504,Pick up the green cube and place it on top of the red cube.,,False,G03,49bac50812dcdfcb2011ac1263ee3e7946681c9106b8769d9e65e1d1842b8c40
+V04_B_017,B,train,485,Pick up the green cube and place it on top of the blue cube.,,False,G03,50e2008b3cb154104496a5569beedbdca017957ea685bf2ad625edddd0a617ca
+V04_B_018,B,train,572,Pick up the red cube and place it on top of the green cube.,,False,G03,38f0df296da9f54f5ad81514a8ae3c8b949069a2814f865d35d6e61fd5c40cff
+V04_B_019,B,train,438,Pick up the green cube and place it on top of the orange cube.,,False,G03,e269138ddef881ee8047fe6e14939319edb82b5e9058faf9eb3993061384511b
+V04_B_020,B,train,390,Pick up the red cube and place it on top of the orange cube.,,False,G03,ff09612f8f4a7f8d1ccae45ed8b6246958c296228631e1e8d4f6a284dda7ad0d
+V04_B_021,B,train,552,Pick up the blue cube and place it on top of the yellow cube.,,False,G04,ce2a529b60afb82031022da62418dab7f961080378e38eecba038492a23a504a
+V04_B_022,B,train,565,Pick up the red cube and place it on top of the yellow cube.,,False,G04,81c4a99cbed26d41dc37b7669546699b1bc0fd09cd1acf98fb9bf25367252af2
+V04_B_023,B,train,440,Pick up the blue cube and place it on top of the red cube.,,False,G04,22eca54fa51acf0e440903819a766d1c80c83d2312176e8c697bc61448ce4964
+V04_B_024,B,train,761,Pick up the orange cube and place it on top of the red cube.,,False,G04,89ac548175aa58508e6fe2b8de5ed4c663210cf6bea85a012de7e287c8294258
+V04_B_025,B,train,361,Pick up the green cube and place it on top of the orange cube.,,False,G04,1cf012b487d04f0a7b655505f5e81cc0dc427375e0162368abea9d4a852b8eb4
+V04_B_026,B,train,488,Pick up the blue cube and place it on top of the red cube.,,False,G05,e15584eb36a35628f74231ccb6e0081adc961433f750df3c5889b6a7cf74ed22
+V04_B_027,B,train,447,Pick up the green cube and place it on top of the blue cube.,,False,G05,e228cc6df3db5e9a8a77db2bc050f916a146db9cb312c6a760b85298847a3340
+V04_B_028,B,train,364,Pick up the orange cube and place it on top of the green cube.,,False,G05,85833aa6fd5d704fdfaccfdc4b54fd29e509c21bc1bb1c55ee461f0fac3fdc15
+V04_B_029,B,train,585,Pick up the yellow cube and place it on top of the red cube.,,False,G05,7d0a5af34a97c1b084a8ab770476f3bc2f747f13f7420769cdf40be205434bb9
+V04_B_030,B,train,364,Pick up the red cube and place it on top of the orange cube.,,False,G05,10ed91cfea83ab0e138f469d3284b60bf10a0b1b45d6bdb7e42f8035117f381c
+V04_B_031,B,train,482,Pick up the blue cube and place it on top of the yellow cube.,,False,G06,7e174ea8a3b9247f101a0a29d7568ac77f2bdf3547aaae61078965ee9611a2ec
+V04_B_032,B,train,538,Pick up the blue cube and place it on top of the orange cube.,,False,G06,81adce1a4c568945cb4043cdce2c9cef2fb4c400404f50190871049a989078c9
+V04_B_033,B,train,461,Pick up the yellow cube and place it on top of the orange cube.,,False,G06,7f7ac8ad812f548c112a4ef7083beb65221e7db27c982712e536d6bd46f30f43
+V04_B_034,B,train,419,Pick up the orange cube and place it on top of the yellow cube.,,False,G06,af59821594922ea408ff5bf80bf9d791720f6bb48a79ec603babf57e5f3bc3aa
+V04_B_035,B,train,373,Pick up the red cube and place it on top of the blue cube.,,False,G06,c0a6937d2963642a0f94f738f59f7cd50278c43297ab3358026e90df59a06350
+V04_B_041,B,train,526,Pick up the orange cube and place it on top of the red cube.,,False,G08,09c0f7349c96d078c31e48fabcb54dd5f00752b611f1e113babaf079e23aee74
+V04_B_042,B,train,446,Pick up the yellow cube and place it on top of the blue cube.,,False,G08,1ffcc2e52cfa74986e862d154852f2fc20ab2e5bb36b1533023e8b4b9d6adae7
+V04_B_043,B,train,533,Pick up the blue cube and place it on top of the orange cube.,,False,G08,0f02e13de08fe00aa7a0a5388cf3657cc51f3eabbe1987224b81dadbf51cc4da
+V04_B_044,B,train,493,Pick up the yellow cube and place it on top of the orange cube.,,False,G08,fe1e6bfa22a8a158a32c272e87556bb192081557ddd302f0ae75ee3743be1df8
+V04_B_045,B,train,378,Pick up the green cube and place it on top of the red cube.,,False,G08,b3a1adb8a2657f4c693d5cc8ba67c3f27e27e05f14e18c15083e9d525f766680
+V04_B_046,B,train,464,Pick up the orange cube and place it on top of the blue cube.,,False,G09,d44ef7793a90cd06aeca3403b4d292354df45de6ea8131e54c579272eaa73533
+V04_B_047,B,train,467,Pick up the green cube and place it on top of the yellow cube.,,False,G09,5ca4e7588100eb4d3da41e90af141647acc16bf147cd2b9db6f5aabcc84028bc
+V04_B_048,B,train,400,Pick up the yellow cube and place it on top of the blue cube.,,False,G09,95800ab10e0d63ecd93e4d0407e3d175e2e06958ba339e882f507591914fa30e
+V04_B_049,B,train,418,Pick up the green cube and place it on top of the blue cube.,,False,G09,de85b47cf1594e7c10f111003be7678520aad02d057c248892e19720beab5897
+V04_B_050,B,train,383,Pick up the orange cube and place it on top of the blue cube.,,False,G09,2c5071bcab4497bf67a99adfa9188f347b738ca1a4db2a00c02fa7e807dc8dd4
