@@ -2,7 +2,7 @@
 
 SO101自建数据集、π0.5后训练与实机部署实践。由 [zhantaicigu](https://github.com/zhantaicigu) 维护。
 
-This project documents two π0.5 post-training runs on self-collected SO101 demonstrations, with recording adapters, training code, guarded deployment, experiment configurations and evidence. Dataset and weight downloads are not published yet. Results are case studies, not a controlled success-rate benchmark.
+This project documents two π0.5 post-training runs on self-collected SO101 demonstrations, with recording adapters, training code, guarded deployment, experiment configurations and evidence. The 89-episode dataset is published on Hugging Face; model weights are not published yet. Results are case studies, not a controlled success-rate benchmark.
 
 ## 模型与版本
 
@@ -39,7 +39,7 @@ This project documents two π0.5 post-training runs on self-collected SO101 demo
 
 ## 数据与训练
 
-当前实际正式录制共150条，分属最新A+B重采90条和另一套颜色选块选杯60条。2号使用前者中入选的89条；数据集第三阶段单独发布，本Git仓库只附任务、划分和校验清单。
+当前实际正式录制共150条，分属最新A+B重采90条和另一套颜色选块选杯60条。2号使用前者中入选的89条；完整89条数据已发布到 [zhuantai/so101-pi05-latest-ab](https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab)，采用CC-BY-4.0；本Git仓库不存储录制文件。
 
 - [数据卡](data/README.md)：六轴绝对动作、30fps、双路640×480；训练79、验证5、测试5。B没有独立留出验证/测试。
 - 训练均为FP32、batch1、梯度累积1、20000优化器步，学习率1e-5到1e-6、预热500步、动作窗口50。
@@ -72,11 +72,20 @@ This project documents two π0.5 post-training runs on self-collected SO101 demo
 | 内容 | 当前状态 |
 |---|---|
 | GitHub代码、说明与参数 | 本仓库 |
-| 完整89条数据与加载示例 | 数据卡/准备脚本已附，完整数据待第三阶段发布 |
+| 完整89条数据与加载示例 | 已发布：[Hugging Face](https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab)；下载、校验及加载脚本已附 |
 | 1号、2号推理权重 | 导出工具已附，权重尚未发布 |
 | 展示网站 | 第四阶段制作，当前index.html为材料索引 |
 | 统一实机成功率 | 尚无符合统一协议的统计；[记录模板](evaluation/trials.csv) |
 
 ## 来源与许可
 
-参考OpenPI、LeRobot、JINNYMO SO101 base及VLASH。见[第三方声明](THIRD_PARTY_NOTICES.md)。自写内容的许可待定；本仓库未对权重或数据作统一开源许可承诺。
+参考OpenPI、LeRobot、JINNYMO SO101 base及VLASH。见[第三方声明](THIRD_PARTY_NOTICES.md)。自写内容的许可待定；本项目自采89条数据采用CC-BY-4.0；代码、实验录像和权重的许可范围分别说明。
+
+## 下载89条数据
+
+```bash
+.venv-control/bin/python scripts/download_dataset.py --repo-id zhuantai/so101-pi05-latest-ab --revision 3d899d3c4904d81938ae70d21d015658a1f5bf6d --output datasets/latest-ab
+.venv-control/bin/python scripts/inspect_dataset.py --dataset-root datasets/latest-ab --split validation
+```
+
+固定提交下载并验证全文件SHA256。Hub网页展示的是89行episode索引，训练输入需通过单episode加载器或准备脚本读取；不要把索引表直接当作frame级训练数据。

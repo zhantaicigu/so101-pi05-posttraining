@@ -24,5 +24,9 @@
   "model_weights_included": false,
   "videos_included": false,
   "repository_url": "https://github.com/zhantaicigu/so101-pi05-posttraining",
-  "website_deployed": false
+  "website_deployed": false,
+  "dataset_status": "PUBLISHED_AND_VERIFIED",
+  "dataset_url": "https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab",
+  "dataset_revision": "3d899d3c4904d81938ae70d21d015658a1f5bf6d",
+  "dataset_license": "cc-by-4.0"
 }

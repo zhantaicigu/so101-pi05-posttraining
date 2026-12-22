@@ -5,6 +5,8 @@ import json
 from pathlib import Path
 from types import SimpleNamespace
 import sys
+import tempfile
+import hashlib
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -62,6 +64,22 @@ class ReleaseTests(unittest.TestCase):
                 manager.action(observation)
         finally:
             manager.close()
+
+    def test_download_verifier_detects_corruption_and_unsafe_paths(self):
+        sys.path.insert(0, str(ROOT/'scripts'))
+        from download_dataset import verify
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root/'sample.txt').write_bytes(b'recorded-data')
+            checksum = hashlib.sha256(b'recorded-data').hexdigest()
+            (root/'CHECKSUMS.sha256').write_text(checksum+'  sample.txt\n')
+            self.assertEqual(verify(root), 1)
+            (root/'sample.txt').write_bytes(b'changed-data')
+            with self.assertRaisesRegex(ValueError, 'checksum differs'):
+                verify(root)
+            (root/'CHECKSUMS.sha256').write_text(checksum+'  ../outside.txt\n')
+            with self.assertRaisesRegex(ValueError, 'unsafe dataset path'):
+                verify(root)
 
 
 if __name__ == '__main__':

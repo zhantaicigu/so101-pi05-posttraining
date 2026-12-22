@@ -1,0 +1,14 @@
+{
+  "repo_id": "zhuantai/so101-pi05-latest-ab",
+  "url": "https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab",
+  "revision": "3d899d3c4904d81938ae70d21d015658a1f5bf6d",
+  "episodes": 89,
+  "frames": 42286,
+  "split_counts": {
+    "train": 79,
+    "validation": 5,
+    "test": 5
+  },
+  "license": "cc-by-4.0",
+  "remote_verified": true
+}

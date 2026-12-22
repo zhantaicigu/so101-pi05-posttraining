@@ -1,3 +1,5 @@
 License Pending
 
-No new open-source license has been selected for project-authored code, documentation, datasets or research artifacts in this repository. No permission beyond applicable law is granted by this notice. Existing third-party licenses and copyright notices remain in force for their respective material. This is a status notice, not an open-source license grant. See THIRD_PARTY_NOTICES.md and licenses/README.md.
+No new open-source license has been selected for project-authored source code, general documentation or research artifacts in this repository. No permission beyond applicable law is granted by this notice. Existing third-party licenses and copyright notices remain in force for their respective material. This is a status notice, not an open-source license grant. See THIRD_PARTY_NOTICES.md and licenses/README.md.
+
+The separate 89-episode SO101 latest A+B dataset is published under CC BY 4.0 at https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab. That dataset license does not relicense this code repository or model weights.

@@ -14,4 +14,4 @@ Upstream license texts are preserved without modification and apply to their cor
 
 Installed upstream revisions and per-module source hashes are recorded in environments/upstream_commits.json and docs/source_provenance.json. Published adaptations replace workstation paths with explicit arguments/environment variables and make deployment provenance independent of private worktrees. The numerical training loss, action normalization and guarded writer logic are retained. The sleep-boundary fix is included.
 
-No model parameters, tokenizer, dataset recordings, private credentials or virtual environment directories are included in this Git repository. Project-authored content has license status pending; public source availability is not an unrestricted reuse grant.
+No model parameters, tokenizer, dataset recordings, private credentials or virtual environment directories are included in this Git repository. The separate 89-episode self-collected dataset is released under CC BY 4.0: https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab. Project-authored content has license status pending; public source availability is not an unrestricted reuse grant.

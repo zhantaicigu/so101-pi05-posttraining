@@ -1,6 +1,6 @@
 # 采集、训练与推理使用说明
 
-以下路径均为用户自己的本地资产；完整数据和推理权重尚未公开，因此这些是准备入口，不是克隆即跑的演示。
+以下路径均为用户自己的本地资产；89条数据已公开，推理权重尚未公开；完整实机复现仍需要匹配模型和自己的硬件配置。
 
 ## 采集
 
@@ -56,3 +56,12 @@ check-only校验数据/配置，不训练模型。正式训练需自行选取新
 若使用1号，切换--model 1和匹配的bundle、任务与标定，并验证其坐标兼容性。--model 2是对外命名，不是本地历史model_02。当前异步接口保留未来状态条件机制；误差、延迟与夹爪下限的诊断见实验记录，不能承诺换机械臂即可复现精度。
 
 关节限幅仍按原接口接受5度/夹爪8个百分点。示例中的1840 ticks来自记录设备，其他夹爪需要实测合适下限。
+
+## 数据下载与验证
+
+```bash
+.venv-control/bin/python scripts/download_dataset.py --repo-id zhuantai/so101-pi05-latest-ab --revision 3d899d3c4904d81938ae70d21d015658a1f5bf6d --output datasets/latest-ab
+.venv-control/bin/python scripts/inspect_dataset.py --dataset-root datasets/latest-ab --split validation
+```
+
+下载器会验证全部638个有效载荷文件。也可对现有目录使用--verify-only。LeRobot读取显式选择全局split，避免把每个实例本地的train=0:1误当全局训练划分。
