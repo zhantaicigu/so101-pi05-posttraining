@@ -1,0 +1,11 @@
+field,value
+reviewed_cycles,2320
+reviewed_duration_s,129.12584549514577
+requested_floor_percent,10.3
+sent_floor_ticks,1858
+effective_floor_percent,10.342511752854264
+floor_applied_cycles,375
+goal_at_floor_cycles,385
+minimum_actual_gripper_ticks,1858
+difference_from_10_4_floor_ticks,1
+force_or_load_data_available_in_control_cycle,False

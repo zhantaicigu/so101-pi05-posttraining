@@ -1,1 +1,30 @@
-<!doctype html><meta charset="utf-8"><title>SO101发布材料整理</title><style>body{font-family:system-ui;max-width:950px;margin:40px auto;padding:20px;line-height:1.8}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ddd;padding:10px;text-align:left}</style><h1>SO101 · π0.5发布材料</h1><p>GitHub发布材料索引，成果展示网站将在第四阶段制作。对外1号=最初A+B；对外2号=最新A+B（本地model_03）。</p><table><tr><th>模型</th><th>选定实验</th><th>执行/重叠</th><th>目标Hz</th><th>实测Hz</th></tr><tr><td>1</td><td>20261220_173916_10ae24</td><td>20/8</td><td>20.0</td><td>17.91</td></tr><tr><td>2</td><td>20261222_140952_fcd4fb</td><td>10/5</td><td>20.0</td><td>13.77</td></tr></table><ul><li><a href="README.md">项目说明</a></li><li><a href="docs/实验参数.md">实验参数</a></li><li><a href="docs/环境与复现.md">环境与复现</a></li><li><a href="licenses/README.md">来源与许可</a></li><li><a href="data/README.md">数据卡</a></li><li><a href="evaluation/README.md">评测协议</a></li><li><a href="docs/待补材料.md">待补材料</a></li></ul><p>完整89条数据已独立发布：<a href="https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab">Hugging Face数据集</a>。模型权重已分别发布到Hugging Face，成功率未统计；代码许可仍待定。</p>
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SO-101 · π0.5 实验索引</title>
+<style>
+*{box-sizing:border-box}body{max-width:980px;margin:auto;padding:32px 5%;font:16px/1.65 system-ui,sans-serif;color:#112d42}
+a{color:#006977;text-underline-offset:3px}h1{line-height:1.25}h2{font-size:1.25rem;margin:2em 0 .4em}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}img{width:100%;display:block;border-radius:8px;margin-bottom:8px}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.95rem}small{color:#4b6574}
+@media(max-width:620px){section{grid-template-columns:1fr}body{padding-top:12px}}
+</style>
+<main>
+<h1>SO-101 · π0.5 后训练与真机抓放</h1>
+<nav><a href="README.md">项目说明</a><a href="docs/dataset.md">数据集</a><a href="docs/training.md">训练方法</a><a href="docs/deployment.md">部署机制</a><a href="docs/USAGE.md">使用命令</a><a href="evaluation/README.md">评测协议</a></nav>
+<p>四版自采数据实验共完成 80,000 次更新。使用公开数据复现时，请选 M03 和命令行编号 2。</p>
+<section>
+<a href="https://zhantaicigu.github.io/2691e38816708a9e9b/preview/square.mp4"><img src="assets/previews/square.jpg" alt="M01 双视角录像">▶ M01 · 蓝块入白杯</a>
+<a href="https://zhantaicigu.github.io/2691e38816708a9e9b/preview/pink.mp4"><img src="assets/previews/pink.jpg" alt="M03 双视角录像">▶ M03 · 多色方块中选绿</a>
+</section>
+<p><small>点击封面可在线播放。片段来自连续运行，尚未按独立回合统计真机成功率。</small></p>
+<nav><a href="https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab">89 条示范</a><a href="https://huggingface.co/zhuantai/so101-pi05-model-1-20k">M01 权重</a><a href="https://huggingface.co/zhuantai/so101-pi05-model-2-20k">M03 权重</a><a href="docs/模型数据关联.md">固定版本与下载命令</a></nav>
+<h2>实验与评测</h2>
+<img src="assets/figures/dataset.png" alt="M01 与 M02 复用 50 条数据，M03 与 M04 复用 50 条数据">
+<nav><a href="experiments/README.md">实验索引</a><a href="docs/实验参数.md">运行参数</a><a href="docs/experiments.md">评测结果</a><a href="docs/failure_analysis.md">错误案例</a><a href="assets/README.md">图表目录</a></nav>
+<h2>复现范围</h2>
+<p>本地索引可离线查看图片。模型权重、数据和 MP4 单独托管，访问时需要联网。</p>
+<nav><a href="docs/环境与复现.md">环境与复现</a><a href="docs/待补材料.md">已核验与待补材料</a><a href="licenses/README.md">许可范围</a></nav>
+</main>
+</html>

@@ -7,6 +7,6 @@
 - VLASH：https://github.com/mit-han-lab/vlash
 - Gemma条款：https://ai.google.dev/gemma/terms
 
-用户已明确选择CC-BY-4.0用于本次89条自采数据及其发布元数据。数据地址：https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab 。完整许可文本和署名说明位于数据仓库LICENSE及ATTRIBUTION.md。
+89 条自采数据及发布元数据使用 CC BY 4.0。数据地址：https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab 。完整许可文本和署名说明位于数据仓库LICENSE及ATTRIBUTION.md。
 
-项目自写代码、独立实机演示录像和权重的许可仍待确定；本Git仓库根LICENSE是状态说明，不是新的统一开源许可授权。数据许可不改变第三方软件和模型权重的条款。
+项目自写代码和独立实机演示录像的许可仍待确定。两版推理包各自附带 Gemma 相关许可及声明。详见[模型与数据对应关系](../docs/模型数据关联.md)和[根目录许可状态](../LICENSE)。

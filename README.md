@@ -1,99 +1,98 @@
-# SO101 · π0.5 Self-collected Data and Post-training
+# π0.5 Post-Training and Real-World Manipulation on SO-101
 
-SO101自建数据集、π0.5后训练与实机部署实践。由 [zhantaicigu](https://github.com/zhantaicigu) 维护。
+**SO-101 机械臂上的视觉语言动作模型后训练与真机抓放**
 
-This project documents two π0.5 post-training runs on self-collected SO101 demonstrations, with recording adapters, training code, guarded deployment, experiment configurations and evidence. The 89-episode dataset is published on Hugging Face; both 20k inference model bundles are published separately on Hugging Face. Results are case studies, not a controlled success-rate benchmark.
+[实机录像](#实机录像) · [公开数据与权重](#公开数据与权重) · [快速开始](#快速开始) · [系统架构](#系统架构) · [实验结果](#实验结果) · [部署指南](docs/deployment.md)
 
-## 模型与版本
+我用主从机械臂采集顶视、腕视图像和六轴动作，从官方 `pi05_base` 出发完成四版全参数后训练。这里记录了机械臂如何根据指令选取方块、放入指定容器，以及它在哪些步骤会出错。
 
-| 对外名称 | 数据与来源 | 本地实验标识 | 状态 |
-|---|---|---|---|
-| 原始基座 | π0.5；两版后训练配置均从官方pi05_base初始化 | official pi05_base | 上游依赖，不附权重 |
-| 1号20k | 最初A50+B50，80/10/10划分 | ab_fp32_20k_save5k10k15k20k | 权重和日志保留；100条原数据路径失效 |
-| 2号20k | 最新A50+B39，79/5/5划分 | model_03_recollect_ab_fp32_20k | 固定数据与检查点本地完整保留 |
+*Four π0.5 fine-tuning runs on SO-101. Start with **M03 (public Model 2)** for the [89 demonstrations](https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab), [training code](training/model_2/train.py) and [20k inference weights](https://huggingface.co/zhuantai/so101-pi05-model-2-20k).*
 
-本地另一个model_02是历史B+B+C实验，不是本次对外2号。原始实机入口曾使用JINNYMO的SO101领域适配检查点；它与上述官方π0.5初始化资产是不同文件，不能合并描述为同一个模型。
+## 实机录像
 
-## 运行画面
+| M01 · 蓝块放入白色方杯 | M03 · 从多色方块中选绿，放入粉杯 |
+| :---: | :---: |
+| [![M01 抓起蓝块，左侧为顶视，右侧为腕视](assets/previews/square.jpg)](https://zhantaicigu.github.io/2691e38816708a9e9b/preview/square.mp4) | [![M03 在干扰色块中夹起绿块，左侧为顶视，右侧为腕视](assets/previews/pink.jpg)](https://zhantaicigu.github.io/2691e38816708a9e9b/preview/pink.mp4) |
+| [▶ 播放双视角录像 · 10 秒 · 3×](https://zhantaicigu.github.io/2691e38816708a9e9b/preview/square.mp4) | [▶ 播放双视角录像 · 11 秒 · 1.75×](https://zhantaicigu.github.io/2691e38816708a9e9b/preview/pink.mp4) |
 
-以下是选定连续运行的稀疏顶部采样，包含场景变化，不能据此统计独立任务成功率。完整双路录像未附本仓库，尚待逐任务分段。
+两段录像均使用 20,000 步检查点。左侧顶视画面显示目标和容器，右侧腕视画面显示夹爪对齐、夹取和释放。录像来自连续运行中的选段，暂未按统一协议统计真机成功率。
 
-| 1号：蓝块→白色方杯 | 2号：绿块→粉杯 |
-|---|---|
-| ![Model 1 sampled run](assets/model_1_run_samples.jpg) | ![Model 2 sampled run](assets/model_2_run_samples.jpg) |
+## 公开数据与权重
 
-## 已核验实验参数
+| 版本 | 下载与训练入口 | 示范组成 | 训练 / 验证 / 测试 |
+| --- | --- | --- | --- |
+| M01 · `--model 1` | [推理权重](https://huggingface.co/zhuantai/so101-pi05-model-1-20k) · [训练代码](training/model_1/train.py) | 初次采集 100 条，原录制目录已失效 | 80 / 10 / 10 |
+| M03 · `--model 2` | [推理权重](https://huggingface.co/zhuantai/so101-pi05-model-2-20k) · [训练代码](training/model_2/train.py) | [重新采集后入选的 89 条](https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab)，共 42,286 帧 | 79 / 5 / 5 |
 
-| 项目 | 1号选定运行 | 2号指定运行 |
-|---|---|---|
-| 实验ID | 20261220_173916_10ae24 | 20261222_140952_fcd4fb |
-| 执行步数 / 提前重叠 | 20 / 8 | 10 / 5 |
-| 目标控制频率 | 20Hz | 20Hz |
-| 整轮实测平均频率 | 17.91Hz | 13.77Hz |
-| FM步数 | 15 | 15 |
-| 关节 / 夹爪每指令限幅 | 5° / 8个百分点 | 5° / 8个百分点 |
-| 夹爪目标下限 | 1859 ticks | 1840 ticks |
-| 结束状态 | 人工中止，无错误记录 | 人工中止，无错误记录 |
+**复现公开数据实验请选择 M03。** 命令行按发布顺序编号，`--model 2` 对应 M03。历史 M02 属于另一组实验。两份推理包各约 12.49 GiB，使用各自的归一化参数。[固定版本与下载命令](docs/模型数据关联.md)
 
-运行参数不同，不构成两模型优劣对照。原始字段见[实验参数说明](docs/实验参数.md)和[结构化记录](experiments/index.json)。完整运行周期数不等于成功任务数。
+### 四版实验如何衔接
 
-## 数据与训练
+| 实验 | 示范组成 | 研究问题 | 资料 |
+| --- | --- | --- | --- |
+| [M01](experiments/M01/) | 放杯 50 + 堆叠 50 | 后训练如何改变动作预测误差？ | [离线评测](evaluation/model_1_historical_offline_results.json) |
+| [M02](experiments/M02/) | 原堆叠 50 + 新 B 28 + 新 C 29 | 夹爪到达闭合下限，为什么仍可能抓空？ | [夹爪诊断](docs/failure_analysis.md) |
+| [M03](experiments/M03/) | 重采放杯 50 + 堆叠 39 | 如何从公开示范重建训练过程？ | [数据卡](data/README.md) |
+| [M04](experiments/M04/) | 复用 M03 的 50 条放杯示范 | 单独训练放杯后，选色与放置会怎样出错？ | [案例对照](#选色与放置) |
 
-当前实际正式录制共150条，分属最新A+B重采90条和另一套颜色选块选杯60条。2号使用前者中入选的89条；完整89条数据已发布到 [zhuantai/so101-pi05-latest-ab](https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab)，采用CC-BY-4.0；本Git仓库不存储录制文件。
+四版清单合计 346 行，按轨迹数据摘要去重后有 **246 份不同的轨迹数据**。M01 和 M02 共用 50 条，M03 和 M04 也共用 50 条。目前 M02 和 M04 只提供实验记录。
 
-- [数据卡](data/README.md)：六轴绝对动作、30fps、双路640×480；训练79、验证5、测试5。B没有独立留出验证/测试。
-- 训练均为FP32、batch1、梯度累积1、20000优化器步，学习率1e-5到1e-6、预热500步、动作窗口50。
-- 训练集q01/q99归一化；六个有效维度补齐至32维，填充维及episode尾部无效步屏蔽。
-- 两版验证集不同，下面的曲线不能作为跨版本性能排名。
+[早期 E1 / E2 动作专家实验](experiments/E1_E2/) · [研究历程](docs/research_history.md) · [数据划分与复用](docs/dataset.md)
 
-![Separate validation curves](assets/validation_curves.png)
+## 系统架构
 
-## 代码入口
+![训练与部署两条流程，分别从采集到导出、从观测到机械臂执行](assets/diagrams/system.png)
 
-| 工作 | 入口 | 依赖 |
-|---|---|---|
-| 采集 | scripts/collect.py | LeRobot 0.4.4控制环境；默认仅检查 |
-| 整理训练清单 | scripts/prepare_training.py | 下载后的独立episode数据 |
-| 后训练 | training/model_1/train.py、training/model_2/train.py | OpenPI/JAX环境、官方初始化资产 |
-| 推理资产导出 | scripts/export_inference.py | 经过核验的原始20k检查点 |
-| 实机接口 | scripts/run_policy.py | 控制环境＋JAX子进程，默认preflight |
+- **训练**　模型根据双视角图像、语言指令和状态预测 50 步动作。四版各训练 20,000 步，合计 80,000 次更新。单卡 RTX PRO 5000 上记录的 FP32 训练显存峰值约为 53.67 GiB。[训练方法与成本](docs/training.md)
+- **部署**　推理进程生成动作块，控制进程提前请求下一块并平滑衔接相邻指令。[动作预取与控制时延](docs/deployment.md)
 
-详细命令：[环境安装](docs/INSTALL.md)、[采集/训练/部署](docs/USAGE.md)。数据与权重未公开下载，当前不能仅克隆仓库即完整复现实机。跨机器端到端安装和硬件运行尚未验收。
+## 实验结果
 
-## 已完成验证与边界
+**M01 的五关节动作预测平均绝对误差从 30.93° 降至 4.87°。** 这是同一组 10 条留出轨迹的离线结果。在另一组 MuJoCo 代理仿真里，20k 检查点抓起 6/6 次，完成放置 0/6 次。完整任务还要检查目标选择、释放位置和稳定性。
 
-- 发布副本Python语法检查、模型版本对应、划分隔离、休眠边界和过期动作拒绝检查。
-- 本地89条快照重建79/5/5清单，发布版训练入口check-only通过，未开始训练。
-- 发布版推理入口配置解析通过，未打开硬件；这不等于移植版GPU推理或实机闭环验收。
-- 1号历史离线/代理仿真结果单独归档；没有把仿真抓起率写成实机任务成功率。
+![M01 离线动作预测误差，五关节以度为单位，夹爪以开度百分点为单位](assets/figures/offline.png)
 
-## 发布状态
+[四版实验结果](docs/experiments.md) · [训练与验证曲线](docs/training.md#训练与验证曲线) · [真机评测协议](evaluation/README.md) · [全部图表及源数据](assets/README.md)
 
-| 内容 | 当前状态 |
-|---|---|
-| GitHub代码、说明与参数 | 本仓库 |
-| 完整89条数据与加载示例 | 已发布：[Hugging Face](https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab)；下载、校验及加载脚本已附 |
-| 1号、2号推理权重 | 已发布：[1号](https://huggingface.co/zhuantai/so101-pi05-model-1-20k) · [2号](https://huggingface.co/zhuantai/so101-pi05-model-2-20k)；约12.49GiB/模型 |
-| 展示网站 | 第四阶段制作，当前index.html为材料索引 |
-| 统一实机成功率 | 尚无符合统一协议的统计；[记录模板](evaluation/trials.csv) |
+## 选色与放置
 
-## 来源与许可
+同一条指令要求将绿色方块放入粉杯。下面两个片段来自同一次 M04 20k 运行。右侧的蓝块也落入了粉杯，仅检查杯中是否有方块会漏掉这次选色错误。
 
-参考OpenPI、LeRobot、JINNYMO SO101 base及VLASH。见[第三方声明](THIRD_PARTY_NOTICES.md)。自写内容的许可待定；本项目自采89条数据采用CC-BY-4.0；代码、实验录像和权重的许可范围分别说明。
+| 选对目标 | 选错目标 |
+| :---: | :---: |
+| [![夹爪持有绿块](assets/previews/green.jpg)](https://zhantaicigu.github.io/2691e38816708a9e9b/preview/green.mp4) | [![夹爪持有蓝块](assets/previews/blue.jpg)](https://zhantaicigu.github.io/2691e38816708a9e9b/preview/blue.mp4) |
+| [▶ 绿块入粉杯 · 10 秒](https://zhantaicigu.github.io/2691e38816708a9e9b/preview/green.mp4) | [▶ 蓝块入粉杯 · 11 秒](https://zhantaicigu.github.io/2691e38816708a9e9b/preview/blue.mp4) |
 
-## 下载89条数据
+[查看 10k 抓空案例与故障分析](docs/failure_analysis.md) · [查看 M03 与 M04 的对照条件](docs/experiments.md#相同的放杯轨迹)
+
+## 快速开始
+
+在 Python 3.12 环境下运行以下命令即可检查版本映射、数据划分和控制时序。此步骤无需 GPU、权重或机械臂。
 
 ```bash
-.venv-control/bin/python scripts/download_dataset.py --repo-id zhuantai/so101-pi05-latest-ab --revision 3d899d3c4904d81938ae70d21d015658a1f5bf6d --output datasets/latest-ab
-.venv-control/bin/python scripts/inspect_dataset.py --dataset-root datasets/latest-ab --split validation
+git clone https://github.com/zhantaicigu/so101-pi05-posttraining.git
+cd so101-pi05-posttraining
+python3.12 -m venv .local/check
+.local/check/bin/python -m pip install numpy==2.2.6
+.local/check/bin/python -m unittest discover -s tests -v
+.local/check/bin/python tools/check_release.py
 ```
 
-固定提交下载并验证全文件SHA256。Hub网页展示的是89行episode索引，训练输入需通过单episode加载器或准备脚本读取；不要把索引表直接当作frame级训练数据。
+| 接下来想做什么 | 操作入口 |
+| --- | --- |
+| 读取一条示范 | 按[安装说明](docs/INSTALL.md)准备控制环境，再[下载数据并读取验证集](docs/USAGE.md#数据下载与验证) |
+| 复现 M03 后训练 | 准备 OpenPI、JAX 和官方初始化资产，按[训练指南](docs/USAGE.md#下载数据后重建训练清单)重建清单并执行 `--check-only` |
+| 使用已有权重 | [下载一个推理包](docs/模型数据关联.md#固定版本下载)，用对应模型编号和本机标定[检查部署配置](docs/USAGE.md#只检查部署配置) |
+| 采集自己的数据 | 查看[双相机与主从臂配置](config/collection.example.json)和[采集流程](docs/USAGE.md#采集) |
 
-## 模型下载与对应关系
+## 代码与复现资料
 
-- [1号20k权重](https://huggingface.co/zhuantai/so101-pi05-model-1-20k)：最初A+B训练结果；新公开89条不是其训练集。
-- [2号20k权重](https://huggingface.co/zhuantai/so101-pi05-model-2-20k)：最新89条A+B训练结果，本地model_03。
-- [完整模型—数据—代码关系及固定版本下载](docs/模型数据关联.md)。
+- [采集](capture/) · [训练清单生成](scripts/prepare_training.py) · [后训练](training/) · [推理包导出](scripts/export_inference.py)
+- [模型配置](config/) · [控制模块](control/) · [部署入口](scripts/run_policy.py) · [离线测试](tests/)
+- [数据发布记录](data/release.json) · [模型发布记录](models/releases.json) · [实验索引](experiments/README.md) · [验证范围与待办](docs/待补材料.md)
 
-权重许可与数据许可分别标明。两份导出均通过参数一致性和固定输入离线推理验证，未执行新实机实验。
+## 引用与许可
+
+引用本项目时请注明 [zhantaicigu / so101-pi05-posttraining](https://github.com/zhantaicigu/so101-pi05-posttraining)、使用的模型编号和提交版本。使用示范数据时请同时注明 [zhantaicigu — SO101 π0.5 Latest A+B Demonstrations](https://huggingface.co/datasets/zhuantai/so101-pi05-latest-ab)。
+
+89 条示范采用 CC BY 4.0。两份权重保留各自的 Gemma 相关条款。自写代码和独立演示录像的许可待定。详见[许可状态](LICENSE)、[第三方来源](THIRD_PARTY_NOTICES.md)及[分项说明](licenses/README.md)。
